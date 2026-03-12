@@ -4,8 +4,8 @@
 -- =============================================
 
 -- Create the database
-CREATE DATABASE IF NOT EXISTS my_database;
-USE my_database;
+CREATE DATABASE IF NOT EXISTS wordpress;
+USE wordpress;
 
 -- Create users table
 CREATE TABLE IF NOT EXISTS users (
